@@ -1,0 +1,5 @@
+{
+  "name": "Ad Variation Builder Pro",
+  "description": "An application to batch produce ad variations by replacing the main product in a sample ad with new products described via text or images, maintaining the original style and lighting.",
+  "requestFramePermissions": []
+}
